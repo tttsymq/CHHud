@@ -6,6 +6,8 @@
   "main": "Index.ets",
   "author": "ch",
   "keywords": ["弹框", "toast"],
-  "license": "Apache-2.0",
+  "homepage": "https://github.com/tttsymq/CHHud.git",
+  "repository": "https://github.com/tttsymq/CHHud.git",
+  "license": "MIT",
   "dependencies": {}
 }

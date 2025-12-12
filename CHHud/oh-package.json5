@@ -1,0 +1,11 @@
+{
+  "name": "@ch/chhud",
+  "version": "1.0.0",
+  "description": "弹框",
+  "license": "MIT",
+  "main": "Index.ets",
+  "author": "ch",
+  "keywords": ["弹框", "toast"],
+  "license": "Apache-2.0",
+  "dependencies": {}
+}
